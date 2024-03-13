@@ -16,3 +16,7 @@ this is my text
 ![](https://github.com/Hashem-Alyasari/SDD/blob/main/images.jpg)
 ##### Heading 5
 [mail me](mailto:202120296@students.asu.edu.jo)
+###### Table:
+|col1|col2|col3|
+-|-|-
+text1|text2|text3
