@@ -1,4 +1,8 @@
 Welcome to the SDD wiki!
+# Table of content
+1. [intro](#Heading-1)
+2. [goals](#Heading-2)
+3. [results](#Heading-3)
 # Heading 1
 * option 1
 * option 2
@@ -20,3 +24,9 @@ this is my text
 |col1|col2|col3|
 -|-|-
 text1|text2|text3
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=-Tkstxraq2U"> 
+		<img src="https://img.youtube.com/vi/-Tkstxraq2U/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
