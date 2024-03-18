@@ -6,9 +6,8 @@
 ASU Edugate is an university website that allows students to access their courses, see grades, upload his homework, con.
 ## How to edit your profile?
 ### prerequisite
-you must have an university account.
-
-
+1. you must have an ASU account.
+<br><br><br><br><br><br>
 1. After sign in, you must click on the arrow next to your profile picture
 
 ![1](https://github.com/Hashem-Alyasari/SDD/assets/163287106/4fa537a8-5f26-4763-95dc-e9391d7efb79)
